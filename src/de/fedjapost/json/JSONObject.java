@@ -1,6 +1,6 @@
 package de.fedjapost.json;
 
-import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
 
@@ -22,7 +22,7 @@ public class JSONObject {
 	 * @throws JSONException When encountering syntax errors
 	 */
 	public JSONObject(String source) {
-		object = new HashMap<>();
+		object = new LinkedHashMap<>();
 		try {
 			parseJSONObject(new JSONTokenizer().tokenize(source), new int[1], true);
 		} catch (ArrayIndexOutOfBoundsException e) {
@@ -34,7 +34,7 @@ public class JSONObject {
 	 * Initializes an empty JSONObject.
 	 */
 	public JSONObject() {
-		object = new HashMap<>();
+		object = new LinkedHashMap<>();
 	}
 
 	/**
