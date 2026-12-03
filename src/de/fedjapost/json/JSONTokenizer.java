@@ -174,6 +174,9 @@ class JSONTokenizer {
 				division = true;
 				advanceCounter();
 			}
+			else if (source.charAt(counter) == '+') {
+				advanceCounter();
+			}
 
 			while (counter < source.length() && Character.isDigit(source.charAt(counter))) {
 				exp *= 10;
